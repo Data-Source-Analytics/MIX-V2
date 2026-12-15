@@ -1,7 +1,7 @@
 /* MIX — Service Worker: офлайн-кэш приложения */
 'use strict';
 
-const CACHE = 'mix-v1.0.0';
+const CACHE = 'mix-v1.0.1';
 const ASSETS = [
   './',
   './index.html',
